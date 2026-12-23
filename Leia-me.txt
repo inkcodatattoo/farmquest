@@ -1,0 +1,1 @@
+FarmQuest V5. Ajuste da franja feminina sob a aba. 2 Boiadeiro, 3 Boné, 5 Gorro, 7 Cowboy de couro, 8 Palha vermelha. Tela 800x760. Desenhe hat em (0,0), cabelo traseiro, busto, pele, camisa, cabelo frontal e sombra em (0,160) e top em (0,0). As prévias de cada busto seguem a ordem dos chapéus e começam na coluna sem cabelo.

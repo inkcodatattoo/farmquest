@@ -1,0 +1,28 @@
+.growth {
+  position:relative; aspect-ratio:543/724; container-type:inline-size;
+  background:url('/plantio/Base.png') center/100% 100% no-repeat;
+  text-align:center; color:#3c190a; font-family:system-ui,sans-serif;
+}
+.growth header {
+  position:absolute; inset:4% 8% auto; background:#ffedc9;
+  font-size:7cqw; font-weight:900; line-height:1.55;
+}
+.growth-info {
+  position:absolute; inset:13% 7% 13%; background:#ffedc9;
+  display:flex; flex-direction:column; align-items:center; font-size:5cqw;
+}
+.growth-info strong {font-size:6cqw}
+.growth-info picture {
+  display:block; width:42%; aspect-ratio:1; margin:3% 0;
+  background:linear-gradient(#fff6d9,#e7f1ab); border:2px solid #96a83e;
+  border-radius:9%; overflow:hidden;
+}
+.growth-info img {width:100%; image-rendering:pixelated; transform:translateY(-6%)}
+.growth-info > b {color:#406607}
+.growth-meter {
+  width:84%; height:6%; margin:4% 0 3%; border:2px solid #6a330d;
+  padding:2px; background:#e0b671; box-shadow:0 2px #fff8dc;
+}
+.growth-meter div {height:100%; background:linear-gradient(#b7ed43 25%,#70b800 25% 75%,#478700 75%)}
+.growth-info span {font-weight:600; font-variant-numeric:tabular-nums}
+.growth-info small {font-size:3.6cqw; margin-top:2%; line-height:1.15}

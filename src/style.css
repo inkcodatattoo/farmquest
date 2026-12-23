@@ -1,0 +1,90 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #23170f; color: #fff2d3; font: 16px system-ui, sans-serif; }
+main { display: grid; justify-items: center; }
+.toolbar { height: 46px; display: grid; align-items: center; }
+button { font: inherit; cursor: pointer; }
+.toolbar button, dialog button { background: #f7ce83; color: #301a0f; border: 1px solid #9f571e; border-radius: 5px; padding: 5px 12px; }
+.map { position: relative; width: min(100vw, calc(100dvh - 46px), 1254px); aspect-ratio: 1; }
+.map img { display:block; width:100%; height:100%; }
+.area { position:absolute; border:0; background:transparent; padding:0; }
+.area:hover, .area:focus-visible { outline: 2px solid #ffde75; outline-offset: -2px; border-radius: 5px; }
+dialog { border: 2px solid #f3bc69; background: #422819; color: inherit; border-radius: 8px; max-width: min(90vw, 360px); }
+dialog h2 { margin-top: 0; }
+dialog::backdrop { background: #0006; }
+.toolbar { display: flex; justify-content: center; gap: 8px; width: 100%; }
+.toolbar select { font: inherit; }
+.bed-ground {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url(/terreno.png) center / 100% 100% no-repeat;
+  clip-path: inset(53.43% 17.86% 34.05% 44.74%);
+}
+.bed { background-repeat: no-repeat; }
+dialog button:disabled { opacity: .6; cursor: default; }
+.map { container-type: inline-size; }
+.coin-balance {
+  position: absolute;
+  inset: 4.4% auto auto 44.1%;
+  width: 11.5%;
+  color: #422819;
+  font: bold clamp(8px, 2.1cqw, 24px) system-ui, sans-serif;
+  text-align: center;
+  pointer-events: none;
+}
+.turnip-sprite {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 78%;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+.map .turnip-sprite img {
+  object-fit: contain;
+  object-position: center bottom;
+  image-rendering: pixelated;
+}
+.seed-icon {
+  display: inline-block;
+  position: relative;
+  width: 24px;
+  height: 18px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+.seed-icon img {
+  position: absolute;
+  width: 64px;
+  height: 64px;
+  left: -20px;
+  top: -43px;
+  image-rendering: pixelated;
+}
+
+/* Painel de colheita: arte original, controles sobre os botões impressos. */
+dialog.harvest-dialog { padding: 0; border: 0; border-radius: 0; background: transparent; width: min(255px, 74.8vw, calc(69.7dvh * 820 / 880)); max-width: none; max-height: none; overflow: visible; }
+.harvest-art { position: relative; width: 100%; aspect-ratio: 820 / 880; }
+.harvest-art img { display: block; width: 100%; height: 100%; }
+dialog .harvest-hit { position: absolute; background: transparent; border: 0; padding: 0; border-radius: 5px; }
+.harvest-confirm { left: 14.5%; top: 64.5%; width: 71%; height: 15%; }
+.harvest-close { left: 26.5%; top: 82.8%; width: 47%; height: 12%; }
+dialog .harvest-hit:hover { background: #fff2; }
+dialog .harvest-hit:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+
+/* Plantio: arte original e dados reais sobrepostos. */
+dialog.planting-dialog { padding:0; border:0; background:transparent; width:min(289px, 74.8vw, 55.25dvh); max-width:none; max-height:none; overflow:visible; }
+.planting-art { position:relative; width:100%; aspect-ratio:543/724; container-type:inline-size; }
+.planting-base { display:block; width:100%; height:100%; }
+.planting-grid { position:absolute; left:8.5%; right:9%; top:13.5%; bottom:27%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-content:start; gap:2%; overflow:auto; color:#482410; font-size:4.4cqw; }
+dialog .planting-card { position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:0; padding:4%; aspect-ratio:1; border:1px solid #cb8b3d; border-radius:8%; background:#ffebc4; color:#482410; font:bold 4.5cqw system-ui,sans-serif; }
+.planting-card img { width:50%; height:auto; image-rendering:pixelated; }
+dialog .planting-card.selected { background:#e0f2a5; border:2px solid #428b13; }
+.planting-check { position:absolute; top:4%; right:5%; color:white; background:#428b13; border-radius:3px; padding:0 4%; }
+dialog .planting-hit { position:absolute; border:0; padding:0; background:transparent; border-radius:5px; }
+.planting-confirm { left:20%; top:76.5%; width:60%; height:9%; }
+.planting-close { left:27.5%; top:87%; width:45%; height:8%; }
+dialog .planting-hit:disabled { background:#563b2255; cursor:not-allowed; }
+dialog .planting-hit:focus-visible { outline:2px solid white; outline-offset:-3px; }
+dialog .planting-hit:not(:disabled):hover { background:#fff2; }
+.planting-grid p { grid-column:1/-1; margin:4%; }

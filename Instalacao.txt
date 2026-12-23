@@ -1,0 +1,6 @@
+FarmQuest • Perfil do jogador
+1. Feche a janela do jogo. Guarde uma cópia de src/main.tsx fora de src antes de substituir. Caso tenha editado esse arquivo desde a versão de 19/12 às 14h18, compare as alterações antes de mesclar.
+2. Copie as pastas src e public deste pacote para C:\FarmQuest\GitHub\farmquest, mesclando as pastas e substituindo src/main.tsx. Mantenha os demais arquivos do jogo.
+3. Execute Abrir_FarmQuest.cmd para reconstruir no Docker. Clique no quadrado do canto superior esquerdo e escolha Mudar aparência.
+4. Salvar guarda a aparência neste navegador e endereço. Cancelar descarta as mudanças. O botão X e Esc fecham o perfil sem salvar edições pendentes.
+O quadrado segue reservado para o nível. Nenhum valor fictício foi colocado. Os nove cortes e as oito cores estão disponíveis no personagem masculino.

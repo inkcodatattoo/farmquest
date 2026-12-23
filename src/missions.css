@@ -1,0 +1,29 @@
+dialog.missions-dialog{padding:0;border:0;background:none;max-width:none;max-height:none;width:min(690px,99vw,106dvh);overflow:visible}
+dialog.missions-dialog::backdrop{background:#0006}
+.fq-book{position:relative;width:100%;aspect-ratio:1.14;container-type:inline-size;color:#46240e;font: bold 2.091cqw Georgia,serif;font-family:Georgia,serif}
+.fq-book *{box-sizing:border-box}
+.fq-book button{font-family:Georgia,serif;cursor:pointer;padding:0;border:0;color:inherit;background:none}
+.fq-book button:focus-visible{outline:3px solid #2077be;outline-offset:2px}
+.fq-book button:hover{filter:brightness(1.12)}
+.gil-paper{position:absolute;left:24.25%;top:.75%;width:51.5%;aspect-ratio:886/1084;background:url(/gilson/prancheta.png) center/contain no-repeat;image-rendering:pixelated}
+.gil-paper header{position:absolute;top:23.2%;left:13%;right:11%;height:9.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:0.335cqw double #b97c3e}
+.gil-paper h2{margin:0;color:#204f35;font:900 4.461cqw/1 Georgia,serif;letter-spacing:-0.153cqw}
+.gil-paper header b{font:bold 2.161cqw Georgia;color:#426126;background:#e5e6a5;padding:0.383cqw 1.603cqw;border-radius:2.091cqw;border:0.195cqw solid #8d9b48}
+.gil-paper nav{position:absolute;top:34%;left:12%;right:10%;height:8%;display:flex;align-items:center;justify-content:space-between}
+.gil-paper nav strong{font:bold 2.683cqw Georgia;color:#71330d}
+.gil-paper nav button,.gil-paper .gil-close{display:grid;place-items:center;font:bold 4.182cqw/.8 Georgia;width:5.297cqw;height:4.6cqw;background:#f5b753;color:#5e290b;border:0.314cqw solid #74360e;box-shadow:inset 0 0.335cqw #ffe69d,0 0.335cqw #8f4616;border-radius:1.045cqw}
+.gil-paper .gil-close{position:absolute;top:9.6%;right:-3.5%;background:#bb351d;color:#fff4c8;height:5.437cqw;width:5.576cqw;box-shadow:inset 0 0.348cqw #ff9957,0 0.348cqw #5b210c;border-color:#64230e}
+.gil-paper ol{position:absolute;top:43%;left:13%;right:11%;margin:0;list-style:none;padding:0}
+.gil-paper li{font:normal 2.091cqw/1.1 Georgia;display:flex;gap:1.324cqw;align-items:center;height:7.806cqw;border-bottom:0.174cqw solid #be925b99}
+.gil-paper li i{width:3.555cqw;height:3.555cqw;display:grid;place-items:center;border:0.335cqw solid #965928;box-shadow:inset 0.244cqw 0.244cqw #e6bd77;background:#fff5cc;border-radius:0.592cqw;font:bold 2.927cqw/1 system-ui}
+.gil-paper li.checked i{background:#476d27;color:#fffbd1;box-shadow:inset 0 0.244cqw #9bb948;border-color:#31481c}
+.gil-paper .checked strong{color:#487024}
+.gil-paper li strong{font:bold 2.579cqw Georgia,serif}
+.gil-paper li small{display:block;font:500 1.938cqw/1.34 system-ui;color:#77411a}
+.gil-pages{position:absolute;top:81.5%;right:20%;font:italic bold 2.091cqw Georgia;color:#764321}
+.fq-book .gil-man{position:absolute;width:24%;aspect-ratio:1;bottom:1%;left:1%;overflow:visible}
+.gil-man img{display:block;position:absolute;left:-4%;width:108%;height:100%;bottom:0;object-fit:contain;object-position:center 64%;image-rendering:auto}
+.gil-balloon{position:absolute;left:26%;top:78%;width:48%;min-height:18%;display:flex;align-items:center;background:#fff0d0;color:#401b0b;border:.45cqw solid #773204;box-shadow:0 0 0 .3cqw #f4bc54,inset 0 0 0 .4cqw #e8ab52;border-radius:1.6cqw;padding:2.4cqw 2cqw 1cqw;font:bold 2.45cqw/1.16 Georgia,serif}
+.gil-balloon b{position:absolute;left:2%;top:-2.6cqw;background:#00473b;color:#ffe29b;border:.35cqw solid #fbba46;box-shadow:0 0 0 .25cqw #572505;padding:.1cqw 2.8cqw;border-radius:1cqw;font-size:2.7cqw}
+.gil-balloon:before{content:'';position:absolute;left:-1.55cqw;top:44%;width:2.4cqw;height:2.4cqw;background:#fff0d0;border-left:.4cqw solid #843b0d;border-bottom:.4cqw solid #843b0d;transform:rotate(45deg)}
+.gil-balloon{text-align:left}.gil-balloon p{margin:0}

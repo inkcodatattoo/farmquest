@@ -1,0 +1,5 @@
+.cida-art{position:absolute;width:24%;bottom:1%;left:1%;overflow:hidden;pointer-events:none}
+.cida-art img{position:absolute;height:200%;max-width:none}
+.cida-talk{position:absolute;left:26%;top:78%;width:48%;min-height:18%;display:flex;align-items:center;background:#fff0d0;color:#401b0b;border:.45cqw solid #773204;box-shadow:0 0 0 .3cqw #f4bc54,inset 0 0 0 .4cqw #e8ab52;border-radius:1.6cqw;padding:2.4cqw 2cqw 1cqw;font:bold 2.45cqw/1.16 Georgia,serif}
+.cida-talk b{position:absolute;left:2%;top:-2.6cqw;background:#00473b;color:#ffe29b;border:.35cqw solid #fbba46;box-shadow:0 0 0 .25cqw #572505;padding:.1cqw 2.8cqw;border-radius:1cqw;font-size:2.7cqw}
+.cida-talk:before{content:'';position:absolute;left:-1.55cqw;top:44%;width:2.4cqw;height:2.4cqw;background:#fff0d0;border-left:.4cqw solid #843b0d;border-bottom:.4cqw solid #843b0d;transform:rotate(45deg)}

@@ -1,0 +1,82 @@
+dialog.profile-dialog {padding:0;border:none;background:transparent;width:min(690px,97vw,124dvh);max-width:100vw;max-height:96dvh;color:#442008;overflow:auto}
+.player-sheet {position:relative;aspect-ratio:1448/1086;background:url('/perfil/painel-limpo.webp') center/contain no-repeat;container-type:inline-size}
+.player-sheet>* {position:absolute}
+.player-sheet h2 {inset:14% 15% auto 42%;font:900 3.5cqw/6cqw Georgia;text-align:center}
+.player-sheet .portrait{left:11.8%;top:16.8%;width:18.8%;height:22.8%;border-radius:8%}
+.portrait,.player-face{overflow:hidden;position:relative}
+.portrait canvas,.player-face canvas{display:block;position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto;image-rendering:pixelated}
+.player-sheet .appearance {left:10.5%;top:39.6%;height:5.8%;width:21.3%;padding:0;font:bold 2cqw system-ui;color:#fffbd1;background:linear-gradient(#759928,#3b6406);border:1px solid #3b4b09;box-shadow:inset 0 2px #bed858,0 2px #542e15}
+.player-sheet .exit-profile {left:87.8%;top:59.5%;width:5.5%;height:7.5%;background:transparent;border:0;padding:0}
+.player-sheet span{left:45%;top:27%;font:bold 2.3cqw system-ui;color:#3c6208}
+.dresser {border:5px solid #66300f;border-radius:15px;background:linear-gradient(#fff1ca,#f6cb87);padding:12px;box-shadow:inset 0 0 0 3px #d68b30;font:600 14px system-ui}
+.dresser h2{background:#154739;color:#ffe5a5;text-align:center;border:2px solid #df9e45;border-radius:9px;margin:0 0 10px;padding:6px;font:bold 23px Georgia}
+.dress-body{display:grid;grid-template-columns:35% 1fr;gap:12px}
+.dresser aside{text-align:center;align-self:center}
+.dresser .portrait{aspect-ratio:1;background:radial-gradient(#fff5d6,#efb362);border:5px ridge #a9611b;border-radius:10px}
+.dresser fieldset {border:1px solid #c78a42;border-radius:8px;background:#fff1cf;padding:5px 7px;margin:0 0 5px;min-width:0}
+.dresser fieldset div,.models,.dresser footer{display:flex;flex-wrap:wrap;gap:5px}
+.models {margin:9px 0;justify-content:center}
+.dresser button{font:700 13px system-ui;background:linear-gradient(#ffefc1,#f2bf77);padding:5px 7px;box-shadow:0 1px #7b4014}
+.dresser .swatch{width:clamp(24px,4.6vw,34px);aspect-ratio:1;background-image:none;border-radius:50%;box-shadow:inset 0 -3px #0002}
+.dresser button[aria-pressed=true]:not(.swatch),.dresser .ok {background:#466b13;color:white}
+.dresser .swatch[aria-pressed=true]{outline:2px solid #345414;outline-offset:1px}
+.dresser button:hover,.player-sheet button:hover{filter:brightness(1.12)}
+.dresser footer{margin-top:6px;justify-content:flex-end;align-items:center}
+.dresser footer button {padding:7px 18px;font-size:15px}
+@media(max-width:550px){
+ dialog.profile-dialog:has(.dresser){width:97vw}
+ .dress-body{display:block}.dresser aside{display:grid;grid-template-columns:38% 1fr;gap:5px;position:sticky;top:0;background:#ffebbd;z-index:1;padding:5px}
+ .dresser .portrait{grid-row:span 2}.dresser .models {align-content:center}
+}
+
+/* Placa de madeira e esmalte */
+.dresser{
+ background:linear-gradient(#ffecc4,#f5ce91) padding-box,repeating-linear-gradient(177deg,#703411 0 3px,#96491d 4px 7px,#773314 9px 12px) border-box;
+ border:8px solid transparent;box-shadow:inset 0 0 0 2px #efa848,inset 0 0 0 4px #914916,inset 0 0 22px #bc621b55;
+ padding:14px;color:#462310
+}
+.dresser h2,.player-sheet .appearance{
+ background:linear-gradient(#226458,#104336 55%,#08372f);
+ border:2px solid #ffc865;color:#ffe6a1;
+ box-shadow:0 0 0 2px #623015,0 3px 0 2px #8d461a,inset 0 0 0 2px #06352e,inset 0 4px #57917a;
+ text-shadow:0 2px #092b24
+}
+.dresser h2{display:flex;align-items:center;justify-content:center;gap:4%;margin:0 auto 16px;width:94%;font:bold clamp(17px,4vw,26px) Georgia;letter-spacing:.02em;padding:9px 0;border-radius:18px 5px}
+.dresser h2:before,.dresser h2:after{content:"";width:14%;height:24px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 24'%3E%3Cpath fill='%23efb951' d='M0 12L5 7L10 12L5 17ZM12 11H53L77 18H68L52 13H12ZM34 4L44 5L51 10L41 9ZM48 2L58 5L64 13L54 9ZM62 3L72 8L77 16L68 11ZM38 20L46 15L55 14L48 19ZM54 22L62 17L70 18L63 22Z'/%3E%3C/svg%3E")}
+.dresser h2:after{transform:scaleX(-1)}
+.dresser button{color:#48230e;border:1px solid #995320;border-radius:6px;cursor:pointer;box-shadow:inset 0 2px #fff5cf,inset 0 -3px #b5632336,0 1px #803b16}
+.dresser button[aria-pressed=true]:not(.swatch),.dresser .ok{background:linear-gradient(#477922,#295813);box-shadow:inset 0 2px #93b947,0 1px #49280c;border-color:#31490a}
+.dresser legend{padding:0 5px;color:#663312;font:bold 16px Georgia}
+.dresser fieldset{padding:7px 9px;margin-bottom:7px}
+.dresser fieldset div{gap:6px}
+.dresser .swatch{padding:0;display:grid;place-items:center}
+.dresser .swatch[aria-pressed=true]{outline:2px solid #194636;outline-offset:1px}
+.dresser .swatch[aria-pressed=true]:after{content:'';width:22%;height:42%;border:solid white;border-width:0 3px 3px 0;transform:translateY(-8%) rotate(45deg);filter:drop-shadow(0 1px 1px #321700)}
+.dresser .portrait{box-shadow:0 0 0 2px #54280d,0 4px #be7737,inset 0 0 16px #90471b77}
+.dresser .models{margin-top:15px}
+.dresser footer{border-top:2px groove #ffdfa1;padding-top:9px;gap:10px}
+.dresser footer .ok{min-width:24%}
+.player-sheet h2{margin:0}
+@media(max-width:550px){.dresser{padding:10px}.dresser h2{gap:2%;width:99%}.dresser .models{margin:0}.dresser fieldset div{gap:6px}.dresser button{font-size:12px}.dresser aside{border-bottom:2px solid #b9712a}}
+.player-sheet .profile-coins{left:45%;top:36%;font:800 2.6cqw system-ui;color:#54270f}.player-sheet span{top:27.5%}
+.portrait img.cut{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;width:auto;max-width:none;image-rendering:pixelated;pointer-events:none}
+
+.player-sheet button.open-closet{left:8.2%;top:48.7%;width:26%;height:9%;border:0;background:transparent;cursor:pointer}
+.player-sheet button.open-closet:hover{background:#ffdf712f}
+.closet .portrait{background-position:center;background-size:cover}
+.closet .presets{margin-top:20px;font:bold 16px Georgia}
+.closet .models{margin:7px auto 12px}
+.closet .models button{min-width:30px}
+.closet fieldset div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.closet fieldset button{padding:5px 2px;min-height:36px}
+@media(max-width:550px){.closet aside .portrait{grid-row:span 3}.closet .presets{margin:0}.closet .models{margin:0}.closet .models button{min-width:24px}}
+
+.area .player-face{display:block;position:absolute;inset:13% 10% 10% 14%;border-radius:9%;pointer-events:none}
+.portrait canvas,.area .player-face canvas{height:110%;max-width:none}
+
+.closet .full-sets img{display:block;width:100%;height:44px;object-fit:cover;object-position:50% 27%;pointer-events:none}
+.closet .full-sets small{display:block;text-align:center;margin-top:7px;font:600 12px system-ui}
+.closet .full-sets button{overflow:hidden}
+@media(min-width:551px){.closet .dress-body article{max-height:calc(90dvh - 150px);overflow-y:auto;scrollbar-color:#95501e #ffe4ab;padding-right:4px}.closet .dress-body{grid-template-columns:35% minmax(0,1fr)}}
+
+dialog.profile-dialog:has(> .player-sheet){width:min(540px,97vw,83dvh)}

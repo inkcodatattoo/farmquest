@@ -1,0 +1,17 @@
+.dresser .appearance-nav{display:flex;gap:6px;margin:3px 0 10px}
+.dresser .appearance-nav button{flex:1;padding:8px 3px;font-size:14px}
+.dresser fieldset .beard-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.dresser .beard-grid button{display:grid;place-items:center;padding:4px 1px 7px;font-size:12px}
+.dresser .beard-grid button:first-child{grid-column:span 2;padding:8px}
+.beard-thumb{display:block;position:relative;overflow:hidden;width:65px;height:48px}
+.beard-thumb img{position:absolute;width:200px;height:150px;max-width:none;left:-72px;top:-73px;image-rendering:pixelated}
+.dresser .beard-grid button:last-child .beard-thumb img{width:160px;height:120px;left:-52px;top:-63px}
+.beard-tone{display:inline-block;width:13px;height:13px;border:1px solid #ffdeac;border-radius:50%;vertical-align:-2px;margin-right:5px;background:#804121}
+.beard-tone.tone-1{background:#262132}
+@media(min-width:551px){
+ .dresser.has-beards .dress-body{grid-template-columns:35% minmax(0,1fr)}
+ .has-beards .appearance-page{max-height:max(195px,calc(94dvh - 205px));overflow:auto;scrollbar-color:#95501e #ffe4ab;padding-right:4px}
+}
+@media(max-width:390px),(min-width:551px) and (max-width:620px){
+ .dresser fieldset .beard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

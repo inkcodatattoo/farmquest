@@ -1,0 +1,113 @@
+{
+  "cores": [
+    "Castanho",
+    "Preto",
+    "Avelã",
+    "Ruivo",
+    "Loiro",
+    "Acaju",
+    "Grisalho",
+    "Roxo"
+  ],
+  "modelos": [
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_24-3.png",
+      "id": 1,
+      "x": 175,
+      "y": 9,
+      "escala": 0.48331415420023016,
+      "origem": [
+        203,
+        294
+      ]
+    },
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_25-4.png",
+      "id": 2,
+      "x": 194,
+      "y": 43,
+      "escala": 0.5225464190981433,
+      "origem": [
+        251,
+        350
+      ]
+    },
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_26-5.png",
+      "id": 3,
+      "x": 166,
+      "y": 29,
+      "escala": 0.4720700985761227,
+      "origem": [
+        178,
+        264
+      ]
+    },
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_26-6.png",
+      "id": 4,
+      "x": 159,
+      "y": 16,
+      "escala": 0.4643226473629783,
+      "origem": [
+        154,
+        253
+      ]
+    },
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_27-7.png",
+      "id": 5,
+      "x": 130,
+      "y": 4,
+      "escala": 0.5058823529411764,
+      "origem": [
+        194,
+        260
+      ]
+    },
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_28-8.png",
+      "id": 6,
+      "x": 162,
+      "y": 28,
+      "escala": 0.5152224824355972,
+      "origem": [
+        213,
+        303
+      ]
+    },
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_58-1.png",
+      "id": 7,
+      "x": 164,
+      "y": 9,
+      "escala": 0.4960272417707151,
+      "origem": [
+        186,
+        274
+      ]
+    },
+    {
+      "arquivo": "Imagem do ChatGPT 4 de out. de 2026, 21_44_59-2.png",
+      "id": 8,
+      "x": 146,
+      "y": 21,
+      "escala": 0.4547325102880658,
+      "origem": [
+        141,
+        250
+      ]
+    },
+    {
+      "arquivo": "Sprite de Cabelo Castanho em Pixel Art.png",
+      "id": 9,
+      "x": 235,
+      "y": 94,
+      "escala": 0.44428969359331477,
+      "origem": [
+        276,
+        396
+      ]
+    }
+  ]
+}

@@ -1,2 +1,0 @@
-# Config
-Schemas e configuração.

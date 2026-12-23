@@ -1,0 +1,64 @@
+dialog.planting-dialog:has(.glass){width:min(690px,100vw,131dvh);outline:none}
+.glass{position:relative;aspect-ratio:1254/920;container-type:inline-size;color:#412108;font:bold 16px Georgia,serif}
+.glass>*{position:absolute}
+.glass h2{clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+/* Original de 1254 px, janela vertical de 180 a 1100. */
+.gh-frame{inset:0;background:url('/emporio.png') center 53.8922%/100% auto no-repeat;
+clip-path:polygon(7% 4%,9% 1.5%,91% 1.5%,93% 4%,93% 18%,94.5% 19%,93% 24%,93% 92%,94.5% 93%,94.5% 98%,5.5% 98%,5.5% 93%,7% 92%,7% 24%,5.5% 19%,7% 18%)}
+.glass button{font:700 2cqw Georgia,serif;padding:0;color:inherit;border:1px solid #8b481a;border-radius:.65cqw;background:linear-gradient(#ffe9b1,#efb655);box-shadow:inset 0 1px #fff3cc,inset 0 -2px #bd7530}
+.glass button:enabled:hover{filter:brightness(1.13);outline:1px solid #ffe483}
+.glass button:focus-visible{outline:3px solid #78eaff;z-index:3}
+.glass .gh-close,.glass .gh-store,.glass .gh-fair{background:transparent;box-shadow:none;border:0}
+.gh-close{left:86%;top:4%;width:5.4%;height:6.6%}
+.gh-store,.gh-fair{top:79.5%;height:7.5%}
+.gh-store{left:61%;width:13%}.gh-fair{left:75%;width:13.4%}
+.gh-tabs,.gh-list,.gh-pages,.gh-order,.gh-detail{display:grid}
+.gh-tabs{left:9.6%;width:48.5%;top:20.7%;height:6.7%;grid-template-columns:repeat(4,1fr);gap:.55cqw;background:#46200c;padding:.28cqw}
+.gh-tabs button{background:linear-gradient(#a95b2c,#703311);color:#fff1c6;border-color:#381906;box-shadow:inset 0 0 0 1px #ce8540;font-size:1.86cqw}
+.gh-tabs button[aria-pressed=true]{background:#ffdc95;color:#401b07;outline:.25cqw solid #81b516}
+.gh-list{left:9.8%;width:48.3%;top:28.4%;height:60.2%;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:.85cqw .65cqw;padding:.6cqw .8cqw;background:repeating-linear-gradient(#2c1006 0%,#55250e 30%,#c17439 30.5%,#713010 32%,#280c02 33.333%)}
+.gh-list button{min-height:0;display:grid;grid-template-rows:63% 19% 18%;place-items:center;background:linear-gradient(90deg,#eab568,#ffe4a8 25%,#ffedc5 60%,#f0bf73);border-color:#341403;box-shadow:inset 0 0 0 .2cqw #bc742e,0 .25cqw .3cqw #180702}
+.gh-list button[aria-pressed=true]{outline:.36cqw solid #acfa35;box-shadow:0 0 1cqw #77c400}
+.gh-list img,.gh-detail img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.gh-list strong{font-size:1.79cqw;white-space:nowrap}
+.gh-list span,.gh-list b{background:#83420e;width:96%;text-align:center;font-size:1.74cqw;color:#ffecbc;border-radius:.35cqw}
+.gh-list b{background:#426515}
+.gh-pages{left:24%;width:19%;top:89.2%;height:5.7%;grid-template-columns:25% 46% 25%;gap:2%;place-items:stretch;background:#54240c;text-align:center;font-size:2.1cqw}
+.gh-pages b{background:#ffdb95;display:grid;place-items:center;border-radius:.5cqw}
+.gh-detail,.gh-order,.gh-locked,.gh-feedback{background:#ffedcb}
+.gh-detail{left:60.8%;width:28.7%;top:29%;height:23%;grid-template-columns:40% 60%;grid-template-rows:100%;align-items:center;font-size:1.92cqw;line-height:1.95}
+.gh-detail strong{display:block;color:#354d09;font-size:2.95cqw;line-height:1.2;border-bottom:1px solid #c6a05e;padding-bottom:.9cqw;margin-bottom:.8cqw}
+.gh-order{left:61%;width:28.2%;top:53%;height:14.8%;grid-template-columns:18% 29% 18% 29%;grid-template-rows:50% 45%;gap:5% 2%;padding:.9cqw;font-size:2.1cqw}
+.gh-order output,.gh-order b,.gh-feedback,.gh-locked{display:grid;place-items:center;text-align:center}
+.gh-order output{background:#fff8e5;border:1px solid #ae733a;border-radius:.5cqw}
+.glass .gh-order button{font-size:2.25cqw}
+.gh-order b{grid-column:1/-1}
+.glass .gh-buy{left:60.8%;width:28.2%;top:68.2%;height:9%;background:linear-gradient(#79ac0c,#366d03);color:white;border:2px solid #344808;box-shadow:inset 0 0 0 .25cqw #add139;font-size:2.18cqw}
+.glass .gh-buy:disabled{opacity:1;filter:grayscale(1)}
+.gh-locked{left:60.7%;width:28.7%;top:52%;height:25.5%;font-size:2.28cqw}
+.gh-feedback{left:61%;width:27%;top:87.6%;height:5%;font-size:1.78cqw;line-height:1.05;color:#405309}
+.gh-feedback:empty{display:none}
+/* Placa do saldo ocupa toda a área interna da moldura original. */
+.gh-coins {
+  left:72.85%;top:4%;width:11.8%;height:5.9%;
+  display:grid;grid-template-columns:3cqw 1fr;align-items:center;
+  padding:0 .55cqw;box-sizing:border-box;
+  background:linear-gradient(#fff6cd,#ffdb89);
+  border-radius:.6cqw;box-shadow:inset 0 0 0 .16cqw #ecaf46;
+  color:#462207;font:800 2.32cqw/1 system-ui;font-variant-numeric:tabular-nums;
+  text-align:center;
+}
+.shop-coin,.shop-lock {width:1em;height:1em;vertical-align:-.13em;pointer-events:none}
+.gh-coins .shop-coin {width:2.85cqw;height:2.85cqw}
+.gh-list span,.gh-list b {height:100%;display:flex;align-items:center;justify-content:center;gap:.5cqw}
+.gh-list span {
+  background:linear-gradient(#4c200d,#713715);
+  box-shadow:inset 0 1px #ab6225;
+}
+.gh-list span:before,.gh-list span:after {
+  content:"";width:1.7cqw;height:1px;background:#d99943;
+}
+.gh-list .shop-lock {height:96%;width:2.1cqw}
+.gh-locked {display:flex;justify-content:center;align-items:center;gap:1cqw}
+.gh-locked .shop-lock {width:3cqw;height:3cqw}
+.glass .gh-buy {font-size:2cqw;white-space:nowrap}
